@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — dvm webworks</title>
+  <meta name="description" content="Explore our portfolio of websites, mobile apps, web apps, and ecommerce projects." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">dvm_webworks</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <h1>Our Projects</h1>
+      <p>A showcase of finished, current, and upcoming work.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="completed">Completed</button>
+          <button class="filter-btn" data-filter="current">Current</button>
+          <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+        </div>
+
+        <div class="cards-grid projects-grid">
+          <div class="project-card" data-status="current">
+            <div class="project-banner">&#128640;</div>
+            <div class="project-body">
+              <span class="project-status status-current">Current</span>
+              <h3>Agaseke Store</h3>
+              <p>
+                Full-featured ecommerce platform with real-time inventory,
+                multi-currency payments, and AI-powered product recommendations.
+              </p>
+              <div class="project-tags">
+                <span>Next.js</span>
+                <span>Flutterwave</span>
+                <span>PostgreSQL</span>
+                <span>Redis</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-status="upcoming">
+            <div class="project-banner">&#128752;</div>
+            <div class="project-body">
+              <span class="project-status status-upcoming">Upcoming</span>
+              <h3>Dvm rides</h3>
+              <p>
+                Uber style application in kigali, vehicle selection,
+                comprehensive safety standards, and AI-powered ride management.
+              </p>
+              <div class="project-tags">
+                <span>T3 Stack</span>
+                <span>Tailwind</span>
+                <span>PlanetScale</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-status="upcoming">
+            <div class="project-banner">&#127775;</div>
+            <div class="project-body">
+              <span class="project-status status-upcoming">Upcoming</span>
+              <h3>Blooming Blog</h3>
+              <p>
+                Minimalist, high-performance blogging platform with MDX
+                support, RSS, and edge-rendered content delivery.
+              </p>
+              <div class="project-tags">
+                <span>Astro</span>
+                <span>MDX</span>
+                <span>Edge</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>dvm webworks</h3>
+        <p>
+          Digital Vision Makers. We build high-performance websites, mobile
+          apps, web applications, and complex ecommerce solutions that drive
+          real results.
+        </p>
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="contact.html">Websites</a></li>
+          <li><a href="contact.html">Mobile Apps</a></li>
+          <li><a href="contact.html">Web Apps</a></li>
+          <li><a href="contact.html">Ecommerce</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">support.webworks@dvm.rw</a></li>
+          <li><a href="tel:+250798736353">+250 798 736 353</a></li>
+          <li><a href="contact.html">Book a Call</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 dvm webworks. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

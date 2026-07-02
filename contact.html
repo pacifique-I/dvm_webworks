@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — dvm webworks</title>
+  <meta name="description" content="Get in touch with dvm webworks. Use our quick contact form or comprehensive project inquiry form." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-logo">dvm_webworks</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="page-header">
+      <h1>Get in Touch</h1>
+      <p>Ready to start something great? Reach out and let's talk.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <h2 class="section-title" style="margin-bottom:32px">Quick Message</h2>
+            <form id="quickForm">
+              <div class="form-group">
+                <label for="quickName">Your Name</label>
+                <input type="text" id="quickName" name="name" required placeholder="e.g. John Doe" />
+                <div class="form-error" id="quickNameError">Please enter your name.</div>
+              </div>
+              <div class="form-group">
+                <label for="quickEmail">Email Address</label>
+                <input type="email" id="quickEmail" name="email" required placeholder="user@example.com" />
+                <div class="form-error" id="quickEmailError">Please enter a valid email.</div>
+              </div>
+              <div class="form-group">
+                <label for="quickMessage">Message</label>
+                <textarea id="quickMessage" name="message" required placeholder="Tell us about your project idea..."></textarea>
+                <div class="form-error" id="quickMsgError">Please enter your message.</div>
+              </div>
+              <button type="submit" class="btn-submit">Send Message</button>
+              <div class="form-success" id="quickSuccess">
+                <p>&#10003; Thanks! Your message has been sent. We'll get back to you shortly.</p>
+              </div>
+            </form>
+
+            <h2 class="section-title" style="margin:48px 0 32px">Start a Project</h2>
+            <p style="color:var(--text-dim);font-size:0.85rem;margin-bottom:24px">
+              Use the comprehensive form below to kick off the project
+              initiation process.
+            </p>
+            <form id="projectForm">
+              <div class="form-group">
+                <label for="projName">Full Name</label>
+                <input type="text" id="projName" name="name" required placeholder="e.g. John Doe" />
+                <div class="form-error" id="projNameError">Please enter your name.</div>
+              </div>
+              <div class="form-group">
+                <label for="projEmail">Email Address</label>
+                <input type="email" id="projEmail" name="email" required placeholder="user@example.com" />
+                <div class="form-error" id="projEmailError">Please enter a valid email.</div>
+              </div>
+              <div class="form-group">
+                <label for="projPhone">Phone Number</label>
+                <input type="tel" id="projPhone" name="phone" placeholder="+250 700 000 000" />
+              </div>
+              <div class="form-group">
+                <label for="projCompany">Company / Organization</label>
+                <input type="text" id="projCompany" name="company" placeholder="e.g. Acme Inc." />
+              </div>
+              <div class="form-group">
+                <label for="projType">Project Type</label>
+                <select id="projType" name="type" required>
+                  <option value="">Select a project type...</option>
+                  <option value="website">Website / Landing Page</option>
+                  <option value="webapp">Web Application</option>
+                  <option value="mobile">Mobile App</option>
+                  <option value="ecommerce">Ecommerce Platform</option>
+                  <option value="other">Other / Complex Project</option>
+                </select>
+                <div class="form-error" id="projTypeError">Please select a project type.</div>
+              </div>
+              <div class="form-group">
+                <label for="projTimeline">Desired Timeline</label>
+                <select id="projTimeline" name="timeline">
+                  <option value="">Select a timeline...</option>
+                  <option value="urgent">ASAP (< 1 month)</option>
+                  <option value="short">1-3 months</option>
+                  <option value="medium">3-6 months</option>
+                  <option value="flexible">Flexible / Not sure</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="projDescription">Project Description</label>
+                <textarea id="projDescription" name="description" required placeholder="Describe your project in detail — goals, features, target audience, tech preferences..."></textarea>
+                <div class="form-error" id="projDescError">Please describe your project.</div>
+              </div>
+              <button type="submit" class="btn-submit">Submit Inquiry</button>
+              <div class="form-success" id="projSuccess">
+                <p>&#10003; Thank you! Your project inquiry has been submitted. We'll review it and contact you within 24 hours.</p>
+              </div>
+            </form>
+          </div>
+
+          <div>
+            <h2 class="section-title" style="margin-bottom:32px">Contact Info</h2>
+            <div class="contact-info">
+              <div class="contact-info-item">
+                <div class="contact-info-icon">&#9993;</div>
+                <div class="contact-info-text">
+                  <h4>Email</h4>
+                  <p><a href="#">support.webworks@dvm.rw</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon">&#9742;</div>
+                <div class="contact-info-text">
+                  <h4>Phone</h4>
+                  <p><a href="tel:+250798736353">+250 798 736 353</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon">&#127758;</div>
+                <div class="contact-info-text">
+                  <h4>Location</h4>
+                  <p>Gasabo, KG — Remote Worldwide</p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon">&#128197;</div>
+                <div class="contact-info-text">
+                  <h4>Book a Call</h4>
+                  <p><a href="#">Schedule a free consultation</a></p>
+                </div>
+              </div>
+              <div class="contact-info-item">
+                <div class="contact-info-icon">&#128172;</div>
+                <div class="contact-info-text">
+                  <h4>Response Time</h4>
+                  <p>We typically respond within 24 hours on business days.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>dvm webworks</h3>
+        <p>
+          Digital Vision Makers. We build high-performance websites, mobile
+          apps, web applications, and complex ecommerce solutions that drive
+          real results.
+        </p>
+        <a href="contact.html" class="btn btn-primary">Start a Project</a>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="contact.html">Websites</a></li>
+          <li><a href="contact.html">Mobile Apps</a></li>
+          <li><a href="contact.html">Web Apps</a></li>
+          <li><a href="contact.html">Ecommerce</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">support.webworks@dvm.rw</a></li>
+          <li><a href="tel:+250798736353">+250 798 736 353</a></li>
+          <li><a href="contact.html">Book a Call</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 dvm webworks. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
