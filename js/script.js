@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  const emailEndpoint = 'https://formsubmit.co/ajax/izabayopaci8@gmail.com';
+  const emailEndpoint = 'https://formsubmit.co/ajax/cd209d3e049cd75e9e2244302eb00728';
 
   function validateField(id, errorId) {
     const field = document.getElementById(id);
